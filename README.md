@@ -2,6 +2,12 @@
 
 JobBloom helps college students find suitable openings, understand what to learn and prepare applications grounded in their own experience. The repository contains a FastAPI resume extraction service and a playful, interactive frontend prototype.
 
+## Resume upload demo
+
+Choose **Upload resume**, select a PDF, then click **Find real jobs**. JobBloom reads the PDF locally, lists the skills it finds and shows openings that mention those skills. The walkthrough uses a fictional student resume.
+
+![A student selects a sample PDF, starts matching, reviews detected skills, and finds an Applied Scientist Intern posting.](docs/resume-demo.gif)
+
 ## Job search demo
 
 ![JobBloom opens Job alerts, filters Groww listings by the keyword intern, and shows the employer application link.](docs/jobbloom-demo.gif)
@@ -16,7 +22,7 @@ npm install
 npm run dev -- --port 3100
 ```
 
-Open [the local preview](http://127.0.0.1:3100). Choose **Explore demo instead** to see the crossing animation and sample dashboard. The page also accepts a PDF selection or drag and drop. This prototype checks the selected file's name, media type and size on your device. It does not read its contents. The same fictional student profile appears in either path.
+Open [the local preview](http://127.0.0.1:3100). Choose **Explore demo instead** to see the crossing animation and sample dashboard. For live matching, start the FastAPI backend as described below, select or drop a text-based PDF, and choose **Find real jobs**.
 
 The dashboard shows three readiness groups, a separate eligibility review card, a skill inventory and two role-based learning plans. You can inspect jobs, bookmark them, see the demo application explanation, confirm skills and mark learning tasks complete. These changes last for the current page session. The sample roles and resources are labeled as synthetic.
 
