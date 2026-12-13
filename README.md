@@ -2,6 +2,10 @@
 
 JobBloom helps college students find suitable openings, understand what to learn and prepare applications grounded in their own experience. The repository contains a FastAPI resume extraction service and a playful, interactive frontend prototype.
 
+## Job search demo
+
+![JobBloom opens Job alerts, filters Groww listings by the keyword intern, and shows the employer application link.](docs/jobbloom-demo.gif)
+
 ## Preview the Pixel Career Journey
 
 Install Node.js 20 or newer. In a terminal, run:
